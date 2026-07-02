@@ -1,0 +1,173 @@
+sections
+0880 - 21f5 : DATA, code
+21f5 - 221e : DATA, data
+221e - 2282 : BSS, bss
+2288 - 9000 : HEAP, heap
+9000 - 9e5f : STACK, stack
+00f7 - 00f7 : ZEROPAGE, zeropage
+0801 - 0853 : DATA, startup
+9ff4 - a000 : SSTACK, sstack
+9ff4 - 9ff4 : SSTACK, clrscr@stack
+9ff4 - 9ff4 : SSTACK, putpch@stack
+9ff4 - 9ff4 : SSTACK, puts@stack
+9fe4 - 9ff4 : SSTACK, nformi@stack
+9fe4 - 9ff4 : SSTACK, nforml@stack
+9ff4 - 9ff4 : SSTACK, isinf@stack
+9feb - 9ff4 : SSTACK, nformf@stack
+9fd2 - 9fe4 : SSTACK, sformat@stack
+9fa0 - 9fd2 : SSTACK, printf@stack
+9ff4 - 9ff4 : SSTACK, init_board@stack
+9ff4 - 9ff4 : SSTACK, gotoxy@stack
+9ff4 - 9ff4 : SSTACK, putchar@stack
+9ff4 - 9ff4 : SSTACK, draw_board@stack
+9ff4 - 9ff4 : SSTACK, check_win@stack
+9ff4 - 9ff4 : SSTACK, kbhit@stack
+9ff4 - 9ff4 : SSTACK, convch@stack
+9ff4 - 9ff4 : SSTACK, getpch@stack
+9ff4 - 9ff4 : SSTACK, getchar@stack
+9ff4 - 9ff4 : SSTACK, srand@stack
+9ff4 - 9ff4 : SSTACK, rand@stack
+9ff4 - 9ff4 : SSTACK, abs@stack
+9ff4 - 9ff4 : SSTACK, generate_mines@stack
+9e64 - 9ff4 : SSTACK, reveal_cell@stack
+9e5f - 9e64 : SSTACK, main@stack
+
+regions
+00f7 - 00ff : 0000, 0000, zeropage
+0801 - 0880 : 0853, 0052, startup
+0880 - 9000 : 221e, 1a02, main
+
+objects
+00f7 - 00f7 : ZeroStart, START:zeropage
+00f7 - 00f7 : ZeroEnd, END:zeropage
+0801 - 0853 : startup, NATIVE_CODE:startup
+0880 - 0b76 : main, NATIVE_CODE:code
+0b76 - 0b80 : clrscr, NATIVE_CODE:code
+0b80 - 0ba8 : printf, NATIVE_CODE:code
+0ba8 - 0feb : sformat, NATIVE_CODE:code
+0feb - 0ffe : puts, NATIVE_CODE:code
+0ffe - 1061 : putpch, NATIVE_CODE:code
+1061 - 117c : nformi, NATIVE_CODE:code
+117c - 12c6 : nforml, NATIVE_CODE:code
+12c6 - 182d : nformf, NATIVE_CODE:code
+182d - 183c : isinf, NATIVE_CODE:code
+183c - 1855 : *, DATA:code
+1855 - 1875 : *, DATA:code
+1875 - 1899 : *, DATA:code
+1899 - 18b5 : *, DATA:code
+18b5 - 18d9 : init_board, NATIVE_CODE:code
+18d9 - 19a6 : draw_board, NATIVE_CODE:code
+19a6 - 19af : gotoxy, NATIVE_CODE:code
+19af - 19cb : *, DATA:code
+19cb - 1a04 : check_win, NATIVE_CODE:code
+1a04 - 1a17 : *, DATA:code
+1a17 - 1a1e : kbhit, NATIVE_CODE:code
+1a1e - 1a28 : getpch, NATIVE_CODE:code
+1a28 - 1a5a : convch, NATIVE_CODE:code
+1a5a - 1a62 : *, DATA:code
+1a62 - 1b9a : generate_mines, NATIVE_CODE:code
+1b9a - 1bc1 : rand, NATIVE_CODE:code
+1bc1 - 1bdb : abs, NATIVE_CODE:code
+1bdb - 1ce1 : reveal_cell, NATIVE_CODE:code
+1ce1 - 1d26 : freg, NATIVE_CODE:code
+1d26 - 1e13 : faddsub, NATIVE_CODE:code
+1e13 - 1ead : crt_fmul, NATIVE_CODE:code
+1ead - 1edb : crt_fmul8, NATIVE_CODE:code
+1edb - 1f89 : crt_fdiv, NATIVE_CODE:code
+1f89 - 1fa7 : divs16, NATIVE_CODE:code
+1fa7 - 1fb5 : negaccu, NATIVE_CODE:code
+1fb5 - 1fc3 : negtmp, NATIVE_CODE:code
+1fc3 - 2044 : divmod, NATIVE_CODE:code
+2044 - 2063 : mods16, NATIVE_CODE:code
+2063 - 2071 : negtmpb, NATIVE_CODE:code
+2071 - 20bd : f32_to_i16, NATIVE_CODE:code
+20bd - 20db : sint16_to_float, NATIVE_CODE:code
+20db - 2104 : uint16_to_float, NATIVE_CODE:code
+2104 - 21eb : divmod32, NATIVE_CODE:code
+21eb - 21f5 : __multab10L, DATA:code
+21f5 - 21f6 : spentry, DATA:data
+21f6 - 21f7 : giocharmap, DATA:data
+21f7 - 21f9 : cursor_x, DATA:data
+21f9 - 21fb : cursor_y, DATA:data
+21fb - 21fd : hit_mine, DATA:data
+21fd - 21ff : first_turn, DATA:data
+2200 - 221c : fround5, DATA:data
+221c - 221e : seed, DATA:data
+221e - 2282 : board, DATA:bss
+221e - 221e : BSSStart, START:bss
+2282 - 2282 : BSSEnd, END:bss
+9e5f - 9e5f : StackEnd, END:stack
+9e5f - 9e64 : main@stack, BSS:main@stack
+9e64 - 9f2c : queue_y, BSS:reveal_cell@stack
+9f2c - 9ff4 : queue_x, BSS:reveal_cell@stack
+9fa0 - 9fd2 : buff, BSS:printf@stack
+9fd2 - 9fdc : sformat@stack, BSS:sformat@stack
+9fdc - 9fe4 : si, BSS:sformat@stack
+9fe4 - 9ff4 : buffer, BSS:nformi@stack
+9fe4 - 9ff4 : buffer, BSS:nforml@stack
+9feb - 9ff4 : nformf@stack, BSS:nformf@stack
+9ff4 - a000 : sstack, STACK:sstack
+
+objects by size
+12c6 (0567) : nformf, NATIVE_CODE:code
+0ba8 (0443) : sformat, NATIVE_CODE:code
+0880 (02f6) : main, NATIVE_CODE:code
+117c (014a) : nforml, NATIVE_CODE:code
+1a62 (0138) : generate_mines, NATIVE_CODE:code
+1061 (011b) : nformi, NATIVE_CODE:code
+1bdb (0106) : reveal_cell, NATIVE_CODE:code
+1d26 (00ed) : faddsub, NATIVE_CODE:code
+2104 (00e7) : divmod32, NATIVE_CODE:code
+18d9 (00cd) : draw_board, NATIVE_CODE:code
+9e64 (00c8) : queue_y, BSS:reveal_cell@stack
+9f2c (00c8) : queue_x, BSS:reveal_cell@stack
+1edb (00ae) : crt_fdiv, NATIVE_CODE:code
+1e13 (009a) : crt_fmul, NATIVE_CODE:code
+1fc3 (0081) : divmod, NATIVE_CODE:code
+221e (0064) : board, DATA:bss
+0ffe (0063) : putpch, NATIVE_CODE:code
+0801 (0052) : startup, NATIVE_CODE:startup
+2071 (004c) : f32_to_i16, NATIVE_CODE:code
+1ce1 (0045) : freg, NATIVE_CODE:code
+19cb (0039) : check_win, NATIVE_CODE:code
+1a28 (0032) : convch, NATIVE_CODE:code
+9fa0 (0032) : buff, BSS:printf@stack
+1ead (002e) : crt_fmul8, NATIVE_CODE:code
+20db (0029) : uint16_to_float, NATIVE_CODE:code
+0b80 (0028) : printf, NATIVE_CODE:code
+1b9a (0027) : rand, NATIVE_CODE:code
+18b5 (0024) : init_board, NATIVE_CODE:code
+2044 (001f) : mods16, NATIVE_CODE:code
+1f89 (001e) : divs16, NATIVE_CODE:code
+20bd (001e) : sint16_to_float, NATIVE_CODE:code
+2200 (001c) : fround5, DATA:data
+1bc1 (001a) : abs, NATIVE_CODE:code
+0feb (0013) : puts, NATIVE_CODE:code
+9fe4 (0010) : buffer, BSS:nformi@stack
+9fe4 (0010) : buffer, BSS:nforml@stack
+182d (000f) : isinf, NATIVE_CODE:code
+1fa7 (000e) : negaccu, NATIVE_CODE:code
+1fb5 (000e) : negtmp, NATIVE_CODE:code
+2063 (000e) : negtmpb, NATIVE_CODE:code
+9ff4 (000c) : sstack, STACK:sstack
+0b76 (000a) : clrscr, NATIVE_CODE:code
+1a1e (000a) : getpch, NATIVE_CODE:code
+21eb (000a) : __multab10L, DATA:code
+9fd2 (000a) : sformat@stack, BSS:sformat@stack
+19a6 (0009) : gotoxy, NATIVE_CODE:code
+9feb (0009) : nformf@stack, BSS:nformf@stack
+9fdc (0008) : si, BSS:sformat@stack
+1a17 (0007) : kbhit, NATIVE_CODE:code
+9e5f (0005) : main@stack, BSS:main@stack
+21f7 (0002) : cursor_x, DATA:data
+21f9 (0002) : cursor_y, DATA:data
+21fb (0002) : hit_mine, DATA:data
+21fd (0002) : first_turn, DATA:data
+221c (0002) : seed, DATA:data
+21f5 (0001) : spentry, DATA:data
+21f6 (0001) : giocharmap, DATA:data
+00f7 (0000) : ZeroStart, START:zeropage
+00f7 (0000) : ZeroEnd, END:zeropage
+221e (0000) : BSSStart, START:bss
+2282 (0000) : BSSEnd, END:bss
+9e5f (0000) : StackEnd, END:stack
