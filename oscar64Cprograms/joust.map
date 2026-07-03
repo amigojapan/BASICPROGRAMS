@@ -1,0 +1,159 @@
+sections
+0880 - 23db : DATA, code
+1dfd - 23f9 : DATA, data
+23f9 - 27f9 : BSS, bss
+2800 - 9000 : HEAP, heap
+9000 - 9f94 : STACK, stack
+00f7 - 00f7 : ZEROPAGE, zeropage
+0801 - 0853 : DATA, startup
+9ff4 - a000 : SSTACK, sstack
+9ff4 - 9ff4 : SSTACK, clrscr@stack
+9ff4 - 9ff4 : SSTACK, init_map@stack
+9ff4 - 9ff4 : SSTACK, gotoxy@stack
+9ff4 - 9ff4 : SSTACK, putpch@stack
+9ff4 - 9ff4 : SSTACK, puts@stack
+9fe4 - 9ff4 : SSTACK, nformi@stack
+9fe4 - 9ff4 : SSTACK, nforml@stack
+9ff4 - 9ff4 : SSTACK, isinf@stack
+9feb - 9ff4 : SSTACK, nformf@stack
+9fd2 - 9fe4 : SSTACK, sformat@stack
+9fa0 - 9fd2 : SSTACK, printf@stack
+9ff4 - 9ff4 : SSTACK, get_map@stack
+9ff4 - 9ff4 : SSTACK, rand@stack
+9ff4 - 9ff4 : SSTACK, wait_frames@stack
+9f94 - 9fa0 : SSTACK, main@stack
+
+regions
+00f7 - 00ff : 0000, 0000, zeropage
+0801 - 0880 : 0853, 0052, startup
+0880 - 9000 : 23f9, 1f79, main
+
+objects
+00f7 - 00f7 : ZeroEnd, END:zeropage
+00f7 - 00f7 : ZeroStart, START:zeropage
+0801 - 0853 : startup, NATIVE_CODE:startup
+0880 - 108b : main, NATIVE_CODE:code
+108b - 1095 : clrscr, NATIVE_CODE:code
+1095 - 1138 : init_map, NATIVE_CODE:code
+1138 - 1141 : gotoxy, NATIVE_CODE:code
+1141 - 1169 : printf, NATIVE_CODE:code
+1169 - 15ac : sformat, NATIVE_CODE:code
+15ac - 15bf : puts, NATIVE_CODE:code
+15bf - 1622 : putpch, NATIVE_CODE:code
+1622 - 173d : nformi, NATIVE_CODE:code
+173d - 1887 : nforml, NATIVE_CODE:code
+1887 - 1dee : nformf, NATIVE_CODE:code
+1dee - 1dfd : isinf, NATIVE_CODE:code
+1dfd - 1dfe : spentry, DATA:data
+1dfe - 1dff : giocharmap, DATA:data
+1e00 - 1e17 : *, DATA:code
+1e17 - 1e2e : *, DATA:code
+1e2e - 1e6f : get_map, NATIVE_CODE:code
+1e6f - 1e96 : rand, NATIVE_CODE:code
+1e96 - 1eba : wait_frames, NATIVE_CODE:code
+1eba - 1ec6 : *, DATA:code
+1ec6 - 1ed1 : *, DATA:code
+1ed1 - 1f16 : freg, NATIVE_CODE:code
+1f16 - 2003 : faddsub, NATIVE_CODE:code
+2003 - 209d : crt_fmul, NATIVE_CODE:code
+209d - 20cb : crt_fmul8, NATIVE_CODE:code
+20cb - 2179 : crt_fdiv, NATIVE_CODE:code
+2179 - 2197 : divs16, NATIVE_CODE:code
+2197 - 21a5 : negaccu, NATIVE_CODE:code
+21a5 - 21b3 : negtmp, NATIVE_CODE:code
+21b3 - 2234 : divmod, NATIVE_CODE:code
+2234 - 2253 : mods16, NATIVE_CODE:code
+2253 - 2261 : negtmpb, NATIVE_CODE:code
+2261 - 22ad : f32_to_i16, NATIVE_CODE:code
+22ad - 22cb : sint16_to_float, NATIVE_CODE:code
+22cb - 22f4 : uint16_to_float, NATIVE_CODE:code
+22f4 - 23db : divmod32, NATIVE_CODE:code
+23db - 23f7 : fround5, DATA:data
+23f7 - 23f9 : seed, DATA:data
+23f9 - 23fb : px, DATA:bss
+23f9 - 23f9 : BSSStart, START:bss
+23fb - 23fd : py, DATA:bss
+23fd - 23ff : vx, DATA:bss
+23ff - 2401 : vy, DATA:bss
+2401 - 2403 : player_alive, DATA:bss
+2403 - 2405 : flap_cooldown, DATA:bss
+2405 - 2407 : ex, DATA:bss
+2407 - 2409 : ey, DATA:bss
+2409 - 240b : evx, DATA:bss
+240b - 240d : evy, DATA:bss
+240d - 240f : enemy_alive, DATA:bss
+240f - 2411 : enemy_flap_cooldown, DATA:bss
+2411 - 27f9 : map, DATA:bss
+27f9 - 27f9 : BSSEnd, END:bss
+9f94 - 9f94 : StackEnd, END:stack
+9f94 - 9fa0 : main@stack, BSS:main@stack
+9fa0 - 9fd2 : buff, BSS:printf@stack
+9fd2 - 9fdc : sformat@stack, BSS:sformat@stack
+9fdc - 9fe4 : si, BSS:sformat@stack
+9fe4 - 9ff4 : buffer, BSS:nforml@stack
+9fe4 - 9ff4 : buffer, BSS:nformi@stack
+9feb - 9ff4 : nformf@stack, BSS:nformf@stack
+9ff4 - a000 : sstack, STACK:sstack
+
+objects by size
+0880 (080b) : main, NATIVE_CODE:code
+1887 (0567) : nformf, NATIVE_CODE:code
+1169 (0443) : sformat, NATIVE_CODE:code
+2411 (03e8) : map, DATA:bss
+173d (014a) : nforml, NATIVE_CODE:code
+1622 (011b) : nformi, NATIVE_CODE:code
+1f16 (00ed) : faddsub, NATIVE_CODE:code
+22f4 (00e7) : divmod32, NATIVE_CODE:code
+20cb (00ae) : crt_fdiv, NATIVE_CODE:code
+1095 (00a3) : init_map, NATIVE_CODE:code
+2003 (009a) : crt_fmul, NATIVE_CODE:code
+21b3 (0081) : divmod, NATIVE_CODE:code
+15bf (0063) : putpch, NATIVE_CODE:code
+0801 (0052) : startup, NATIVE_CODE:startup
+2261 (004c) : f32_to_i16, NATIVE_CODE:code
+1ed1 (0045) : freg, NATIVE_CODE:code
+1e2e (0041) : get_map, NATIVE_CODE:code
+9fa0 (0032) : buff, BSS:printf@stack
+209d (002e) : crt_fmul8, NATIVE_CODE:code
+22cb (0029) : uint16_to_float, NATIVE_CODE:code
+1141 (0028) : printf, NATIVE_CODE:code
+1e6f (0027) : rand, NATIVE_CODE:code
+1e96 (0024) : wait_frames, NATIVE_CODE:code
+2234 (001f) : mods16, NATIVE_CODE:code
+2179 (001e) : divs16, NATIVE_CODE:code
+22ad (001e) : sint16_to_float, NATIVE_CODE:code
+23db (001c) : fround5, DATA:data
+15ac (0013) : puts, NATIVE_CODE:code
+9fe4 (0010) : buffer, BSS:nforml@stack
+9fe4 (0010) : buffer, BSS:nformi@stack
+1dee (000f) : isinf, NATIVE_CODE:code
+2197 (000e) : negaccu, NATIVE_CODE:code
+21a5 (000e) : negtmp, NATIVE_CODE:code
+2253 (000e) : negtmpb, NATIVE_CODE:code
+9f94 (000c) : main@stack, BSS:main@stack
+9ff4 (000c) : sstack, STACK:sstack
+108b (000a) : clrscr, NATIVE_CODE:code
+9fd2 (000a) : sformat@stack, BSS:sformat@stack
+1138 (0009) : gotoxy, NATIVE_CODE:code
+9feb (0009) : nformf@stack, BSS:nformf@stack
+9fdc (0008) : si, BSS:sformat@stack
+23f7 (0002) : seed, DATA:data
+23f9 (0002) : px, DATA:bss
+23fb (0002) : py, DATA:bss
+23fd (0002) : vx, DATA:bss
+23ff (0002) : vy, DATA:bss
+2401 (0002) : player_alive, DATA:bss
+2403 (0002) : flap_cooldown, DATA:bss
+2405 (0002) : ex, DATA:bss
+2407 (0002) : ey, DATA:bss
+2409 (0002) : evx, DATA:bss
+240b (0002) : evy, DATA:bss
+240d (0002) : enemy_alive, DATA:bss
+240f (0002) : enemy_flap_cooldown, DATA:bss
+1dfd (0001) : spentry, DATA:data
+1dfe (0001) : giocharmap, DATA:data
+00f7 (0000) : ZeroEnd, END:zeropage
+00f7 (0000) : ZeroStart, START:zeropage
+23f9 (0000) : BSSStart, START:bss
+27f9 (0000) : BSSEnd, END:bss
+9f94 (0000) : StackEnd, END:stack
