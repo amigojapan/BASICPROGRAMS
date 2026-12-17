@@ -1,0 +1,231 @@
+sections
+0880 - 261d : DATA, code
+261d - 265b : DATA, data
+265b - 34bd : BSS, bss
+34c0 - 9000 : HEAP, heap
+9000 - 9f58 : STACK, stack
+00f7 - 00f7 : ZEROPAGE, zeropage
+0801 - 0853 : DATA, startup
+9fea - a000 : SSTACK, sstack
+9fea - 9fea : SSTACK, clock@stack
+9fea - 9fea : SSTACK, clrscr@stack
+9fea - 9fea : SSTACK, init_grid@stack
+9fea - 9fea : SSTACK, init_enemies@stack
+9fea - 9fea : SSTACK, update_claimed_pct@stack
+9fea - 9fea : SSTACK, gotoxy@stack
+9fea - 9fea : SSTACK, putpch@stack
+9fea - 9fea : SSTACK, putch@stack
+9fea - 9fea : SSTACK, put_char_xy@stack
+9fea - 9fea : SSTACK, cell_glyph@stack
+9fea - 9fea : SSTACK, draw_enemies@stack
+9fea - 9fea : SSTACK, draw_grid@stack
+9fea - 9fea : SSTACK, puts@stack
+9fda - 9fea : SSTACK, nformi@stack
+9fda - 9fea : SSTACK, nforml@stack
+9fea - 9fea : SSTACK, isinf@stack
+9fe1 - 9fea : SSTACK, nformf@stack
+9fc8 - 9fda : SSTACK, sformat@stack
+9f96 - 9fc8 : SSTACK, printf@stack
+9f96 - 9f96 : SSTACK, draw_hud@stack
+9f94 - 9f96 : SSTACK, start_round@stack
+9f94 - 9f94 : SSTACK, init_game@stack
+9fea - 9fea : SSTACK, kbhit@stack
+9fea - 9fea : SSTACK, convch@stack
+9fea - 9fea : SSTACK, getch@stack
+9fea - 9fea : SSTACK, is_round_over@stack
+9fea - 9fea : SSTACK, is_opposite_direction@stack
+9fea - 9fea : SSTACK, set_direction@stack
+9f91 - 9f94 : SSTACK, handle_input@stack
+9fea - 9fea : SSTACK, is_safe_cell@stack
+9fea - 9fea : SSTACK, reset_flood_grid@stack
+9fea - 9fea : SSTACK, push_flood_cell@stack
+9fea - 9fea : SSTACK, flood_from@stack
+9fea - 9fea : SSTACK, seed_enemy_regions@stack
+9fea - 9fea : SSTACK, apply_territory_capture@stack
+9fea - 9fea : SSTACK, capture_territory@stack
+9fe8 - 9fea : SSTACK, step_player@stack
+9fea - 9fea : SSTACK, enemy_blocked_at@stack
+9fea - 9fea : SSTACK, step_enemies@stack
+9f8f - 9f96 : SSTACK, update_game@stack
+9fea - 9fea : SSTACK, shutdown_game@stack
+9f58 - 9f8f : SSTACK, main@stack
+
+regions
+00f7 - 00ff : 0000, 0000, zeropage
+0801 - 0880 : 0853, 0052, startup
+0880 - 9000 : 265b, 2c3d, main
+
+objects
+00f7 - 00f7 : ZeroStart, START:zeropage
+00f7 - 00f7 : ZeroEnd, END:zeropage
+0801 - 0853 : startup, NATIVE_CODE:startup
+0880 - 08bb : main, NATIVE_CODE:code
+08bb - 08ca : init_game, NATIVE_CODE:code
+08ca - 096e : start_round, NATIVE_CODE:code
+096e - 097f : clock, NATIVE_CODE:code
+097f - 0989 : clrscr, NATIVE_CODE:code
+0989 - 09bf : init_grid, NATIVE_CODE:code
+09bf - 0a12 : init_enemies, NATIVE_CODE:code
+0a12 - 0a85 : update_claimed_pct, NATIVE_CODE:code
+0a85 - 0ae6 : draw_grid, NATIVE_CODE:code
+0ae6 - 0aef : gotoxy, NATIVE_CODE:code
+0aef - 0b52 : putpch, NATIVE_CODE:code
+0b52 - 0b64 : cell_glyph, NATIVE_CODE:code
+0b64 - 0b88 : draw_enemies, NATIVE_CODE:code
+0b88 - 0c05 : draw_hud, NATIVE_CODE:code
+0c05 - 0c2d : printf, NATIVE_CODE:code
+0c2d - 1070 : sformat, NATIVE_CODE:code
+1070 - 1083 : puts, NATIVE_CODE:code
+1083 - 119e : nformi, NATIVE_CODE:code
+119e - 12e8 : nforml, NATIVE_CODE:code
+12e8 - 184f : nformf, NATIVE_CODE:code
+184f - 185e : isinf, NATIVE_CODE:code
+185e - 187b : *, DATA:code
+187b - 1898 : *, DATA:code
+1898 - 18b9 : *, DATA:code
+18b9 - 197d : handle_input, NATIVE_CODE:code
+197d - 1984 : kbhit, NATIVE_CODE:code
+1984 - 1990 : getch, NATIVE_CODE:code
+1990 - 19c2 : convch, NATIVE_CODE:code
+19c2 - 19cc : is_round_over, NATIVE_CODE:code
+19cc - 1a0b : set_direction, NATIVE_CODE:code
+1a0b - 1a51 : is_opposite_direction, NATIVE_CODE:code
+1a51 - 1b62 : update_game, NATIVE_CODE:code
+1b62 - 1d08 : step_player, NATIVE_CODE:code
+1d08 - 1d31 : capture_territory, NATIVE_CODE:code
+1d31 - 1d75 : reset_flood_grid, NATIVE_CODE:code
+1d75 - 1d9d : seed_enemy_regions, NATIVE_CODE:code
+1d9d - 1e47 : flood_from, NATIVE_CODE:code
+1e47 - 1ece : push_flood_cell, NATIVE_CODE:code
+1ece - 1f16 : apply_territory_capture, NATIVE_CODE:code
+1f16 - 209f : step_enemies, NATIVE_CODE:code
+209f - 20dd : enemy_blocked_at, NATIVE_CODE:code
+20dd - 2113 : mul32by8, NATIVE_CODE:code
+2113 - 2158 : freg, NATIVE_CODE:code
+2158 - 2245 : faddsub, NATIVE_CODE:code
+2245 - 22df : crt_fmul, NATIVE_CODE:code
+22df - 230d : crt_fmul8, NATIVE_CODE:code
+230d - 23bb : crt_fdiv, NATIVE_CODE:code
+23bb - 23d9 : divs16, NATIVE_CODE:code
+23d9 - 23e7 : negaccu, NATIVE_CODE:code
+23e7 - 23f5 : negtmp, NATIVE_CODE:code
+23f5 - 2476 : divmod, NATIVE_CODE:code
+2476 - 2495 : mods16, NATIVE_CODE:code
+2495 - 24a3 : negtmpb, NATIVE_CODE:code
+24a3 - 24ef : f32_to_i16, NATIVE_CODE:code
+24ef - 250d : sint16_to_float, NATIVE_CODE:code
+250d - 2536 : uint16_to_float, NATIVE_CODE:code
+2536 - 261d : divmod32, NATIVE_CODE:code
+261d - 261e : spentry, DATA:data
+261e - 2626 : start_x, DATA:data
+2626 - 262e : start_y, DATA:data
+262e - 2636 : start_vx, DATA:data
+2636 - 263e : start_vy, DATA:data
+263e - 263f : giocharmap, DATA:data
+263f - 265b : fround5, DATA:data
+265b - 29f3 : grid, DATA:bss
+265b - 265b : BSSStart, START:bss
+29f3 - 29f5 : flood_sp, DATA:bss
+29f5 - 2d8d : flood, DATA:bss
+2d8d - 3125 : stack_x, DATA:bss
+3125 - 34bd : stack_y, DATA:bss
+34bd - 34bd : BSSEnd, END:bss
+9f58 - 9f58 : StackEnd, END:stack
+9f58 - 9f8d : game, BSS:main@stack
+9f8f - 9f96 : update_game@stack, BSS:update_game@stack
+9f91 - 9f94 : handle_input@stack, BSS:handle_input@stack
+9f94 - 9f96 : start_round@stack, BSS:start_round@stack
+9f96 - 9fc8 : buff, BSS:printf@stack
+9fc8 - 9fd2 : sformat@stack, BSS:sformat@stack
+9fd2 - 9fda : si, BSS:sformat@stack
+9fda - 9fea : buffer, BSS:nforml@stack
+9fda - 9fea : buffer, BSS:nformi@stack
+9fe1 - 9fea : nformf@stack, BSS:nformf@stack
+9fe8 - 9fea : step_player@stack, BSS:step_player@stack
+9fea - a000 : sstack, STACK:sstack
+
+objects by size
+12e8 (0567) : nformf, NATIVE_CODE:code
+0c2d (0443) : sformat, NATIVE_CODE:code
+265b (0398) : grid, DATA:bss
+29f5 (0398) : flood, DATA:bss
+2d8d (0398) : stack_x, DATA:bss
+3125 (0398) : stack_y, DATA:bss
+1b62 (01a6) : step_player, NATIVE_CODE:code
+1f16 (0189) : step_enemies, NATIVE_CODE:code
+119e (014a) : nforml, NATIVE_CODE:code
+1083 (011b) : nformi, NATIVE_CODE:code
+1a51 (0111) : update_game, NATIVE_CODE:code
+2158 (00ed) : faddsub, NATIVE_CODE:code
+2536 (00e7) : divmod32, NATIVE_CODE:code
+18b9 (00c4) : handle_input, NATIVE_CODE:code
+230d (00ae) : crt_fdiv, NATIVE_CODE:code
+1d9d (00aa) : flood_from, NATIVE_CODE:code
+08ca (00a4) : start_round, NATIVE_CODE:code
+2245 (009a) : crt_fmul, NATIVE_CODE:code
+1e47 (0087) : push_flood_cell, NATIVE_CODE:code
+23f5 (0081) : divmod, NATIVE_CODE:code
+0b88 (007d) : draw_hud, NATIVE_CODE:code
+0a12 (0073) : update_claimed_pct, NATIVE_CODE:code
+0aef (0063) : putpch, NATIVE_CODE:code
+0a85 (0061) : draw_grid, NATIVE_CODE:code
+09bf (0053) : init_enemies, NATIVE_CODE:code
+0801 (0052) : startup, NATIVE_CODE:startup
+24a3 (004c) : f32_to_i16, NATIVE_CODE:code
+1ece (0048) : apply_territory_capture, NATIVE_CODE:code
+1a0b (0046) : is_opposite_direction, NATIVE_CODE:code
+2113 (0045) : freg, NATIVE_CODE:code
+1d31 (0044) : reset_flood_grid, NATIVE_CODE:code
+19cc (003f) : set_direction, NATIVE_CODE:code
+209f (003e) : enemy_blocked_at, NATIVE_CODE:code
+0880 (003b) : main, NATIVE_CODE:code
+0989 (0036) : init_grid, NATIVE_CODE:code
+20dd (0036) : mul32by8, NATIVE_CODE:code
+9f58 (0035) : game, BSS:main@stack
+1990 (0032) : convch, NATIVE_CODE:code
+9f96 (0032) : buff, BSS:printf@stack
+22df (002e) : crt_fmul8, NATIVE_CODE:code
+1d08 (0029) : capture_territory, NATIVE_CODE:code
+250d (0029) : uint16_to_float, NATIVE_CODE:code
+0c05 (0028) : printf, NATIVE_CODE:code
+1d75 (0028) : seed_enemy_regions, NATIVE_CODE:code
+0b64 (0024) : draw_enemies, NATIVE_CODE:code
+2476 (001f) : mods16, NATIVE_CODE:code
+23bb (001e) : divs16, NATIVE_CODE:code
+24ef (001e) : sint16_to_float, NATIVE_CODE:code
+263f (001c) : fround5, DATA:data
+9fea (0016) : sstack, STACK:sstack
+1070 (0013) : puts, NATIVE_CODE:code
+0b52 (0012) : cell_glyph, NATIVE_CODE:code
+096e (0011) : clock, NATIVE_CODE:code
+9fda (0010) : buffer, BSS:nforml@stack
+9fda (0010) : buffer, BSS:nformi@stack
+08bb (000f) : init_game, NATIVE_CODE:code
+184f (000f) : isinf, NATIVE_CODE:code
+23d9 (000e) : negaccu, NATIVE_CODE:code
+23e7 (000e) : negtmp, NATIVE_CODE:code
+2495 (000e) : negtmpb, NATIVE_CODE:code
+1984 (000c) : getch, NATIVE_CODE:code
+097f (000a) : clrscr, NATIVE_CODE:code
+19c2 (000a) : is_round_over, NATIVE_CODE:code
+9fc8 (000a) : sformat@stack, BSS:sformat@stack
+0ae6 (0009) : gotoxy, NATIVE_CODE:code
+9fe1 (0009) : nformf@stack, BSS:nformf@stack
+261e (0008) : start_x, DATA:data
+2626 (0008) : start_y, DATA:data
+262e (0008) : start_vx, DATA:data
+2636 (0008) : start_vy, DATA:data
+9fd2 (0008) : si, BSS:sformat@stack
+197d (0007) : kbhit, NATIVE_CODE:code
+9f8f (0007) : update_game@stack, BSS:update_game@stack
+9f91 (0003) : handle_input@stack, BSS:handle_input@stack
+29f3 (0002) : flood_sp, DATA:bss
+9f94 (0002) : start_round@stack, BSS:start_round@stack
+9fe8 (0002) : step_player@stack, BSS:step_player@stack
+261d (0001) : spentry, DATA:data
+263e (0001) : giocharmap, DATA:data
+00f7 (0000) : ZeroStart, START:zeropage
+00f7 (0000) : ZeroEnd, END:zeropage
+265b (0000) : BSSStart, START:bss
+34bd (0000) : BSSEnd, END:bss
+9f58 (0000) : StackEnd, END:stack
